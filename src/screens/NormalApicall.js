@@ -32,7 +32,6 @@ const NormalApicall = () => {
             <Text
               style={{ fontSize: 20, color: 'black', backgroundColor: 'blue' }}
             >
-              {' '}
               {data.title}
             </Text>
             <Text style={{ fontSize: 20, color: 'white' }}> {data.body}</Text>

@@ -10,7 +10,10 @@ import {
 import React from 'react';
 import { SafeAreaView, SafeAreaProvider } from 'react-native-safe-area-context';
 
-const { width: SCREEN_WIDTH } = Dimensions.get('window'); // explain it
+const { width: SCREEN_WIDTH } = Dimensions.get('window'); // Dimension(object) hai react native ka jo mobile screen ka height or width deta hai
+// same code without destructuring.....
+// const screen = Dimensions.get('window');
+// const SCREEN_WIDTH = screen.width;
 
 const images = [
   require('./assets/img1.jpeg'),

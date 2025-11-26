@@ -13,6 +13,11 @@ import SimpleFlatList from './src/screens/SimpleFlatList';
 import ScrollScreenView from './src/screens/ScrollScreenView';
 import ScrollScreenHorizontal from './src/screens/ScrollScreenHorizontal';
 import NormalApicall from './src/screens/NormalApicall';
+import ListWithApiData from './src/screens/ListWithApiData';
+import CrudCreate from './src/screens/crud/CrudCreate';
+import CrudNavigator from './src/screens/crud/CrudNavigator';
+
+import Paginated from './src/screens/pagination/Paginated';
 
 // const Root = () => (
 //   <GestureHandlerRootView style={{ flex: 1 }}>
@@ -20,4 +25,4 @@ import NormalApicall from './src/screens/NormalApicall';
 //   </GestureHandlerRootView>
 // );
 
-AppRegistry.registerComponent(appName, () => NormalApicall);
+AppRegistry.registerComponent(appName, () => Paginated);
