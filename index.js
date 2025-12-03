@@ -3,7 +3,7 @@
  */
 
 import { AppRegistry } from 'react-native';
-import App from './App';
+// import App from './App';
 import { name as appName } from './app.json';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import DrawerNavigator from './src/navigation/drawer/DrawerNavigator';
@@ -18,6 +18,8 @@ import CrudCreate from './src/screens/crud/CrudCreate';
 import CrudNavigator from './src/screens/crud/CrudNavigator';
 
 import Paginated from './src/screens/pagination/Paginated';
+import AuthenticationLogin from './src/screens/authentication/LoginScreen';
+import App from './src/screens/authentication/App';
 
 // const Root = () => (
 //   <GestureHandlerRootView style={{ flex: 1 }}>
@@ -25,4 +27,4 @@ import Paginated from './src/screens/pagination/Paginated';
 //   </GestureHandlerRootView>
 // );
 
-AppRegistry.registerComponent(appName, () => Paginated);
+AppRegistry.registerComponent(appName, () => App);
